@@ -8,4 +8,7 @@
 
 * [Node.js Tutorial](https://www.youtube.com/watch?v=-u-j7uqU7sI&list=PL6gx4Cwl9DGBMdkKFn3HasZnnAqVjzHn_)
 
+* [Git install](https://git-scm.com/downloads)
+
+
 * [Intellij IDEA install](https://www.jetbrains.com/)
