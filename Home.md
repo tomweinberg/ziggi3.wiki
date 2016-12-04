@@ -14,7 +14,7 @@ Ziggi use node.js (HTML & Javascrip) and mongodb.
 
     3.git
 
-    4.intellij- useful for codeing (not necessary )
+    4.intellij- useful for codeing (not necessary )-free for 5 years to students
 
 * Secend step: open cmd.exe
 
@@ -22,7 +22,7 @@ Ziggi use node.js (HTML & Javascrip) and mongodb.
 
     2.mkdir c:\data\db
 
-    3.open mongodb - (open from cmd.exe mongod)
+    3.open mongodb - (open from cmd.exe mongod.exe)
 
     4.open from __another__ cmd.exe the ziggi folder and then:
 
