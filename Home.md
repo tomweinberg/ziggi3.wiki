@@ -32,7 +32,7 @@ Ziggi use node.js (HTML & Javascrip) and mongodb.
 
     5.open http://localhost:5000/ (you will see Ziggi website).
 
-   * note:  for searching coueres you need to change in app/config.js the value of cacheOnly to false
+   * note:  for searching courses you need to change in app/config.js the value of cacheOnly to false
 
 
 
